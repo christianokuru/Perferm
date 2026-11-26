@@ -28,8 +28,8 @@ export const siteConfig = {
   },
   /** Website designer & developer — surfaced in the footer, meta author tags and JSON-LD. */
   developer: {
-    name: "Okuru Christian",
-    url: "https://okuru-christian.vercel.app/",
+    name: "Kylva",
+    url: "https://kylva.com",
   },
   announcements: [
     "Delivery to all 36 states + FCT",
